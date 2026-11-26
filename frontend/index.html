@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marksheet · Auto grader</title>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- Offline demo? Download this file next to index.html and use src="chart.umd.min.js" -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head><body>
+<nav>
+  <h1>Marksheet</h1>
+  <button data-v="submit" class="on">Submit assignment</button>
+  <button data-v="dash">Dashboard</button>
+  <button data-v="ref">Reference answer</button>
+  <div class="key"><input id="key" type="password" placeholder="Admin key"><div id="keyMsg"></div></div>
+</nav>
+<main id="main"></main>
+<div id="scrim" class="hidden"></div>
+<aside id="drawer" class="hidden"><div class="dh"><b id="dtitle"></b><button id="dclose" class="btn ghost">Close</button></div><div id="dbody"></div></aside>
+<script src="app.js"></script>
+</body></html>

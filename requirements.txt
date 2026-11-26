@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+ollama
+pymupdf
+python-docx
+rapidfuzz
+rapidocr
+onnxruntime
+opencv-python
+numpy
